@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "traputilities",
+	"version": "${version}",
+	"name": "TrapUtilities",
+	"description": "Подсветка криво поставленных блоков для стройки и траперства.",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.traputils.TrapUtilities"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

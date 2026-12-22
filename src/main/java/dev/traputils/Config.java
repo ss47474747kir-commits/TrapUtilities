@@ -20,7 +20,7 @@ public class Config {
 	public boolean terracotta = false;
 	/** Правильное направление глазурованной керамики: 0..3 */
 	public int terracottaDirection = 0;
-	public boolean throughWalls = true;
+	public boolean damageLabels = true;
 	public int radius = 32;
 	public int color = 0;
 

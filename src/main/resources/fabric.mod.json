@@ -3,7 +3,7 @@
 	"id": "traputilities",
 	"version": "${version}",
 	"name": "TrapUtilities",
-	"description": "Подсветка криво поставленных блоков для стройки и траперства.",
+	"description": "Подсветка криво поставленных блоков и расчёт урона капельников.",
 	"environment": "client",
 	"entrypoints": {
 		"client": ["dev.traputils.TrapUtilities"]

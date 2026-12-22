@@ -28,7 +28,7 @@ public class MenuScreen extends Screen {
 		option(() -> "Глазурованная керамика: " + onOff(c.terracotta), () -> c.terracotta = !c.terracotta);
 		option(() -> "Верный поворот керамики: " + DIRECTION_NAMES[Math.floorMod(c.terracottaDirection, 4)],
 				() -> c.terracottaDirection = (c.terracottaDirection + 1) % 4);
-		option(() -> "Видно сквозь стены: " + onOff(c.throughWalls), () -> c.throughWalls = !c.throughWalls);
+		option(() -> "Урон на капельниках: " + onOff(c.damageLabels), () -> c.damageLabels = !c.damageLabels);
 		option(() -> "Радиус: " + c.radius, () -> c.radius = nextRadius(c.radius));
 		option(() -> "Цвет: " + Highlighter.COLOR_NAMES[Math.floorMod(c.color, Highlighter.COLOR_NAMES.length)],
 				() -> c.color = (c.color + 1) % Highlighter.COLOR_NAMES.length);
@@ -65,7 +65,7 @@ public class MenuScreen extends Screen {
 	public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
 		super.render(graphics, mouseX, mouseY, delta);
 		graphics.drawCenteredString(font, title, width / 2, top() - 14, 0xFFFFFFFF);
-		graphics.drawCenteredString(font, "Найдено: " + Highlighter.count(), width / 2, top() + 9 * 22 + 10, 0xFFAAAAAA);
+		graphics.drawCenteredString(font, "Найдено: " + Highlighter.count(), width / 2, top() + 9 * 22 + 12, 0xFFAAAAAA);
 	}
 
 	@Override
